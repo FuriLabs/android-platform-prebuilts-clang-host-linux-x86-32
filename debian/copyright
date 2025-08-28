@@ -26,6 +26,7 @@ License: APACHE-2-LLVM-EXCEPTIONS
 
 Files: debian/*
 Copyright: 2020 Eugenio "g7" Paolantonio
+           2025 Bardia Moshiri
 License: APACHE-2-LLVM-EXCEPTIONS
  On Debian systems the full text of the Apache Software License 2.0 can be
  found in the `/usr/share/common-licenses/Apache-2.0' file.
@@ -49,6 +50,7 @@ License: APACHE-2-LLVM-EXCEPTIONS
 Files: debian/copyright
 Copyright: 2003-2020 Sylvestre Ledru and others
            2020 Eugenio "g7" Paolantonio
+           2025 Bardia Moshiri
 License: APACHE-2-LLVM-EXCEPTIONS
  On Debian systems the full text of the Apache Software License 2.0 can be
  found in the `/usr/share/common-licenses/Apache-2.0' file.
